@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.png" alt="Evil Factory Reborn Icon" width="160"></p>
+
 # Evil Factory Reborn
 
 [English](#english) · [Português](#português)

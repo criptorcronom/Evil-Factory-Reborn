@@ -1,8 +1,11 @@
-# Only these three root files belong in the public Git history.
+# Only the public documentation and its icon belong in the Git history.
 /*
 !/.gitignore
 !/DISCLAIMER.md
 !/README.md
+!/docs/
+/docs/*
+!/docs/icon.png
 
 # Signing keys and certificates
 *.keystore
