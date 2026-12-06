@@ -1,0 +1,41 @@
+# Only these three root files belong in the public Git history.
+/*
+!/.gitignore
+!/DISCLAIMER.md
+!/README.md
+
+# Signing keys and certificates
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Local exports, tools, and proprietary project contents
+unity-export/
+ExportedProject/
+evil-factory-decompiled/
+tools/
+Assets/
+Packages/
+ProjectSettings/
+Logs/
+UserSettings/
+*.unitypackage
+*.assetbundle
+*.jar
+*.zip
+
+# Builds, caches, and editor settings
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.apk
+*.aab
+.vs/
+.vscode/
+.idea/
+.cursor/
